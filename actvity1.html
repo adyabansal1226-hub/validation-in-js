@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>html form</title>
+    <script>
+        function validateFORM(){
+            var x=document.forms["myForm"]["fname"].value
+            if(x==""){
+                alert("name is empty")
+                return false
+            }
+            else document.write("name successfully submitted")
+        }
+    </script>
+</head>
+<body>
+    <form name="myForm" onsubmit="validateFORM()">
+        name:<input name="fname" type="text">
+        <input type="submit" value="Submit">
+        <p id="message"></p>
+    </form>
+</body>
+</html>

@@ -1,0 +1,20 @@
+<title>html form</title>
+    <script>
+        function validateFORM(){
+            var x=document.forms["myForm"]["fname"].value
+            if(x<10 || x>100){
+                alert("not allowed")
+                return false
+            }
+            else document.write("thats a valid number")
+        }
+    </script>
+</head>
+<body>
+    <form name="myForm" onsubmit="validateFORM()">
+        name:<input name="fname" type="number">
+        <input type="submit" value="Submit">
+        <p id="message"></p>
+    </form>
+</body>
+</html>
